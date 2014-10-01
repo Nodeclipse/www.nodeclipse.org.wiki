@@ -1,0 +1,1 @@
+[how-tracking-scripts-affect-page-loads](http://mrcoles.com/blog/how-tracking-scripts-affect-page-loads/)
