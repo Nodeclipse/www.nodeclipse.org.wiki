@@ -1,2 +1,3 @@
+- https://marketplace.eclipse.org/content/webclipse https://www.genuitec.com/products/webclipse/
 - http://marketplace.eclipse.org/content/maven-phases-and-goals
-- http://marketplace.eclipse.org/content/marker-manager Commercial, no way to contact
+- http://marketplace.eclipse.org/content/marker-manager http://www.markermanager.com/ Commercial, no way to contact 
